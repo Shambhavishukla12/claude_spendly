@@ -507,6 +507,27 @@ a { color: inherit; text-decoration: none; }
     color: var(--ink-faint);
 }
 
+.legal-bar {
+    border-top: 1px solid var(--border);
+    padding: 1rem 2rem;
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--ink-muted);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.legal-bar a {
+    color: var(--ink-muted);
+    transition: color 0.2s;
+}
+
+.legal-bar a:hover { color: var(--ink); }
+
+.legal-sep { color: var(--ink-faint); }
+
 /* ------------------------------------------------------------------ */
 /* Responsive                                                          */
 /* ------------------------------------------------------------------ */
